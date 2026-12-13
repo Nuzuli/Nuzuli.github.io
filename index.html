@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zainal Nuzuli — Developer Indie dari Bogor</title>
+<meta name="description" content="Zainal Nuzuli, developer indie dan penulis dari Bogor. Game Android, aplikasi, dan paket open-source Python.">
+<style>
+  :root{
+    --bg:#0f1419; --surface:#1a222c; --surface2:#222d3a;
+    --text:#e8eef4; --muted:#9fb0c0; --accent:#14b8a6; --accent2:#2dd4bf;
+    --border:#2c3a48; --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;padding:0 16px 48px}
+  .wrap{max-width:760px;margin:0 auto}
+  header{text-align:center;padding:48px 0 8px}
+  .avatar{font-size:64px;line-height:1}
+  h1{font-size:1.9rem;margin:12px 0 4px}
+  .tagline{color:var(--accent2);font-weight:600}
+  .bio{color:var(--muted);margin:16px auto 0;max-width:600px}
+  .social{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 8px}
+  .social a{background:var(--surface);border:1px solid var(--border);color:var(--text);text-decoration:none;padding:8px 16px;border-radius:999px;font-size:.95rem}
+  .social a:hover{border-color:var(--accent);color:var(--accent2)}
+  h2{font-size:1.3rem;margin:36px 0 14px;border-bottom:2px solid var(--accent);padding-bottom:6px}
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+  .card .icon{font-size:2rem;line-height:1}
+  .card h3{margin:8px 0 6px;font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.95rem}
+  .price{color:var(--accent2);font-weight:700;margin-top:10px}
+  .btn{display:inline-block;margin-top:12px;background:var(--accent);color:#06231f;font-weight:700;text-decoration:none;padding:10px 18px;border-radius:10px}
+  .btn:hover{background:var(--accent2)}
+  .btn.ghost{background:transparent;color:var(--accent2);border:1px solid var(--accent)}
+  ul.pkgs{list-style:none}
+  ul.pkgs li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+  ul.pkgs a{color:var(--accent2);text-decoration:none;font-weight:600;font-family:ui-monospace,Menlo,Consolas,monospace}
+  ul.pkgs span{color:var(--muted);font-size:.93rem}
+  .novel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+  .novel p{color:var(--muted)}
+  footer{margin-top:44px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--border);padding-top:20px}
+  footer a{color:var(--accent2);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="avatar">👨‍💻</div>
+  <h1>Zainal Nuzuli</h1>
+  <p class="tagline">Developer indie &amp; penulis dari Bogor</p>
+  <p class="bio">
+    Halo! Saya Zainal Nuzuli dari Bogor, Jawa Barat. Latar belakang saya penulis kreatif
+    (tiga novel romance terbit di KBM App) dan pekerja logistik/dokumen. Saya mulai belajar
+    dan membangun dengan Python sejak Oktober 2026 — bukan software engineer karier,
+    tapi indie maker yang serius merilis produk kecil yang berguna: game Android,
+    aplikasi, dan paket open-source.
+  </p>
+  <nav class="social">
+    <a href="https://github.com/Nuzuli">🐙 GitHub</a>
+    <a href="https://www.threads.com/@zainalnuzuli">🧵 Threads</a>
+    <a href="https://x.com/nuzuli_zainal">𝕏 X</a>
+    <a href="mailto:inalnuzuli@gmail.com">✉️ Email</a>
+  </nav>
+</header>
+
+<h2>🎮 Game Android</h2>
+<div class="grid">
+  <div class="card">
+    <div class="icon">🏎️</div>
+    <h3>Super Speed Dash</h3>
+    <p>Balapan 3 jalur: geser kiri/kanan hindari mobil, kumpulin koin, makin lama makin kencang. 100% offline, tanpa iklan, ringan di HP kentang.</p>
+    <p class="price">Rp19.000 — sekali bayar, main selamanya</p>
+    <a class="btn" href="http://lynk.id/inz18/mnq6kek5mojw">Beli di Lynk.id</a>
+  </div>
+  <div class="card">
+    <div class="icon">🍜</div>
+    <h3>Warung Simulator</h3>
+    <p>Jadi pemilik warung: layani pembeli sebelum kesabarannya habis, kumpulkan tip kalau cepat, capai target harian dalam 90 detik. Makin hari makin ramai!</p>
+    <p class="price">Rp19.000 — sekali bayar, main selamanya</p>
+    <a class="btn" href="http://lynk.id/inz18/kn0ew9974n1p">Beli di Lynk.id</a>
+  </div>
+</div>
+
+<h2>📱 Aplikasi</h2>
+<div class="grid">
+  <div class="card">
+    <div class="icon">🪪</div>
+    <h3>KualitasID</h3>
+    <p>Cek validitas NIK dan data Indonesia (NPWP, nomor HP, tanggal, Rupiah, plat nomor) 100% lokal di perangkat — tanpa internet, data tidak dikirim ke mana-mana.</p>
+    <a class="btn ghost" href="https://github.com/Nuzuli/kualitasid-app">GitHub</a>
+    <a class="btn ghost" href="https://pypi.org/project/kualitasid/">PyPI</a>
+  </div>
+  <div class="card">
+    <div class="icon">🔍</div>
+    <h3>Sosmed Scanner</h3>
+    <p>Cek ketersediaan username di 20 platform media sosial sekaligus. Cocok buat yang mau bikin brand atau akun baru.</p>
+    <a class="btn ghost" href="https://github.com/Nuzuli/sosmed-scanner-app">GitHub</a>
+    <a class="btn ghost" href="https://pypi.org/project/sosmed-scanner/">PyPI</a>
+  </div>
+</div>
+
+<h2>📦 Paket Open-Source</h2>
+<ul class="pkgs">
+  <li><a href="https://pypi.org/project/cronplain/">cronplain</a> <span>— penjelasan jadwal cron dalam bahasa manusia (PyPI)</span></li>
+  <li><a href="https://pypi.org/project/textwash/">textwash</a> <span>— pembersih teks ringan tanpa dependensi (PyPI)</span></li>
+  <li><a href="https://pypi.org/project/pyrepo-doctor/">pyrepo-doctor</a> <span>— pemeriksaan kesehatan repo Python (PyPI)</span></li>
+  <li><a href="https://pypi.org/project/antimata/">antimata</a> <span>— alat bantu privasi untuk teks (PyPI)</span></li>
+  <li><a href="https://www.npmjs.com/package/bahasa-lint">bahasa-lint</a> <span>— linter ejaan &amp; gaya Bahasa Indonesia untuk Markdown (npm)</span></li>
+</ul>
+<p style="color:var(--muted);font-size:.93rem">Paket lainnya ada di <a href="https://github.com/Nuzuli" style="color:var(--accent2)">GitHub saya</a>.</p>
+
+<h2>📚 Novel</h2>
+<div class="novel">
+  <p>Sebagai penulis, saya menulis novel romance dengan nama pena <strong style="color:var(--text)">DonnaR</strong> di QuarterFull,
+  termasuk <em>“Diceraikan Saat Hamil oleh CEO Arogan, Lima Tahun Kemudian Aku Kembali Sebagai Bosnya”</em>,
+  dan tiga novel yang terbit di KBM App.</p>
+</div>
+
+<footer>
+  <p>Kontak: <a href="mailto:inalnuzuli@gmail.com">inalnuzuli@gmail.com</a></p>
+  <p style="margin-top:8px"><a href="privacy/">Kebijakan Privasi</a> · © 2026 Zainal Nuzuli, Bogor, Indonesia</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# app-ads.txt — Zainal Nuzuli (Nuzuli.github.io)
+#
+# File ini adalah placeholder. Baris resmi AdMob (format:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0)
+# akan ditambahkan di sini SETELAH akun Google AdMob aktif dan
+# publisher ID diterbitkan. Jangan mengarang publisher ID.
